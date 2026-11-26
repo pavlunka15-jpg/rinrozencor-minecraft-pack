@@ -1,5 +1,5 @@
 {
   "minecraft": "1.20.1",
-  "loader": "vanilla",
-  "loaderVersion": ""
+  "loader": "fabric",
+  "loaderVersion": "0.20.1"
 }
